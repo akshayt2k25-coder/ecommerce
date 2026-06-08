@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "999383697997",
+    "project_id": "commerceapp-1ab8e",
+    "storage_bucket": "commerceapp-1ab8e.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:999383697997:android:b434dd7f3f23461a1baa04",
+        "android_client_info": {
+          "package_name": "com.example.flutter_application_1"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCS5RWMLynyzX4FZI_L7tQ8OPzb9iABTFU"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
